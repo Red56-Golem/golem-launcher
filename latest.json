@@ -1,7 +1,8 @@
 {
-  "version": "1.80.1",
+  "version": "1.80.2",
   "file": "golem-debug.jar",
-  "sha256": "56f1737aed157da9bc64030603d3932366ae3ffb11375690744411a8167fdc90",
-  "size": 4365165,
-  "notes": "Safe mode back in the new menu (click GOLEM); classic menu option removed"
+  "sha256": "3efb27db93678ef14af8f638d6e2957a4fdd26406a7d2123996b25e1b09c3264",
+  "size": 4388646,
+  "notes": "Security fixes: signed updates, safer installs and a locked-down Multi Instance link",
+  "sig": "QI+xzPujoGuCPJi5H4Xd2U+avzHxknHXjxqYFyd30bQVzP0k7ixYE9LVp/MFLUBTD+K5izQ0pQusFXMndflOCQ=="
 }

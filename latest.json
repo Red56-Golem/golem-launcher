@@ -1,8 +1,8 @@
 {
-  "version": "1.80.2",
+  "version": "1.80.3",
   "file": "golem-debug.jar",
-  "sha256": "3efb27db93678ef14af8f638d6e2957a4fdd26406a7d2123996b25e1b09c3264",
-  "size": 4388646,
-  "notes": "Security fixes: signed updates, safer installs and a locked-down Multi Instance link",
-  "sig": "QI+xzPujoGuCPJi5H4Xd2U+avzHxknHXjxqYFyd30bQVzP0k7ixYE9LVp/MFLUBTD+K5izQ0pQusFXMndflOCQ=="
+  "sha256": "403a5c3782b72f8af5b34aa2a7f7e9080a04ab32253cdfa4c401fd80910a5a4b",
+  "size": 4403932,
+  "notes": "Bubble letters in the menu. Friends, Waypoints, Theme, Config and Baritone now open inside the new menu",
+  "sig": "dSYmNy6vouf67f8zflpA/AIeoObn9ebxJ1vXN44rQqsYPNwgNuJKVL1QqG2aQcADEMi18c+ISuI7jOev8F5XDw=="
 }

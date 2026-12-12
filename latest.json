@@ -1,8 +1,8 @@
 {
-  "version": "1.85.0",
+  "version": "1.86.0",
   "file": "golem-debug.jar",
-  "sha256": "36d3ddb2ef16827cc24cf71d1c4d58e5a91f89057c92cdf4a5b18e28a97cc236",
-  "size": 4600902,
-  "notes": "Shift-click two HUD pieces in the HUD editor to combine them: they stay edge to edge and move together",
-  "sig": "/qIcJRuZ7giW12wR518YOTGS1d8k2VkXdesKjAYj/yAsgFKX4pwW+VCL3ynHkhk59unAb5d/Quk/cuuAGYECBw=="
+  "sha256": "65e99f54f243f48453eca4696c92540b0c24ea6603545f463c7e5434dcf7f086",
+  "size": 4639573,
+  "notes": "Two new base finders: AFK Spot Finder and Hidden Light Finder. Loot drops from chat get a waypoint for 2 minutes. New waypoint look. Staff List no longer posts in chat.",
+  "sig": "uN5y3amSl0HB+6+37tBzw+Y/IGDkLJ8kyzK2itotZNitvNaBl0LkpeRVf5oRxb5FOzDkJQzP7O2ZoiytbLjwAg=="
 }

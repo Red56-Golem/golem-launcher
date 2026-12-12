@@ -1,8 +1,8 @@
 {
-  "version": "1.83.0",
+  "version": "1.84.0",
   "file": "golem-debug.jar",
-  "sha256": "47a18f70c1d554143100f0e6505b3dcebe11b7913022ce59c32c9bb21db8404c",
-  "size": 4590301,
-  "notes": "New HUD editor, restyled HUD elements, and a pulsing intro the first time you open the menu on a server",
-  "sig": "rNddqDTRqY1KxQTPPo2rpIPS0KOBllziRL1ztMf2u7pgMhYenlSlzjoPEiTzC1oivjc0oGXqh5fynjJKKiK4Dw=="
+  "sha256": "0a72e42b780aff589611983e3687cfa9af6ee8002461ddacd9a20388fc68bcbb",
+  "size": 4577816,
+  "notes": "One Info HUD instead of six, a new HUD look, HUD text follows your menu font, and loading a config keeps your HUD and colors",
+  "sig": "MymAON21rBQTmJwS5b7axpbouMhNvTf+Q6kzny4r1k5nHtzaLDPc8D6bV6fzFQb/G0edkj0H1o2DHf5AsdF9Ag=="
 }

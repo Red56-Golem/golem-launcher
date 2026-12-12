@@ -1,8 +1,8 @@
 {
-  "version": "1.81.0",
+  "version": "1.82.0",
   "file": "golem-debug.jar",
-  "sha256": "8556cedca6606c6531944bb9cbf708ea9581da2e1ac405817a32a49923b638c6",
-  "size": 4519782,
-  "notes": "Golem Debug is now Redox Debug: new look and logo, a font picker, full module descriptions, snow and animations",
-  "sig": "EmOvQR0N+ZNVC7lMqeca9qwSlImG90cns5zBPDorAI+IUOhYVYTeb1/aki2Zv6S+1yfa8Bu/KRO/mo/jTnFZAA=="
+  "sha256": "1fcbf1834df8ed884c91b032710f3c8c05b5f5d93176ea3f57c27d7739d9dbda",
+  "size": 4561336,
+  "notes": "12 new themes with their own effects, a theme gallery, and witch hat and crown logos",
+  "sig": "qLAfNsQG6KLOPlwnD8JVUbbvaZvpzj6DIYTRQIUvYlDzQa/8+lKZv15tFopcnVzUHyVnxtXjiI+gtovkeYxLBw=="
 }

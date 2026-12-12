@@ -1,8 +1,8 @@
 {
-  "version": "1.82.0",
+  "version": "1.83.0",
   "file": "golem-debug.jar",
-  "sha256": "1fcbf1834df8ed884c91b032710f3c8c05b5f5d93176ea3f57c27d7739d9dbda",
-  "size": 4561336,
-  "notes": "12 new themes with their own effects, a theme gallery, and witch hat and crown logos",
-  "sig": "qLAfNsQG6KLOPlwnD8JVUbbvaZvpzj6DIYTRQIUvYlDzQa/8+lKZv15tFopcnVzUHyVnxtXjiI+gtovkeYxLBw=="
+  "sha256": "47a18f70c1d554143100f0e6505b3dcebe11b7913022ce59c32c9bb21db8404c",
+  "size": 4590301,
+  "notes": "New HUD editor, restyled HUD elements, and a pulsing intro the first time you open the menu on a server",
+  "sig": "rNddqDTRqY1KxQTPPo2rpIPS0KOBllziRL1ztMf2u7pgMhYenlSlzjoPEiTzC1oivjc0oGXqh5fynjJKKiK4Dw=="
 }

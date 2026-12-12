@@ -1,8 +1,8 @@
 {
-  "version": "1.84.0",
+  "version": "1.85.0",
   "file": "golem-debug.jar",
-  "sha256": "0a72e42b780aff589611983e3687cfa9af6ee8002461ddacd9a20388fc68bcbb",
-  "size": 4577816,
-  "notes": "One Info HUD instead of six, a new HUD look, HUD text follows your menu font, and loading a config keeps your HUD and colors",
-  "sig": "MymAON21rBQTmJwS5b7axpbouMhNvTf+Q6kzny4r1k5nHtzaLDPc8D6bV6fzFQb/G0edkj0H1o2DHf5AsdF9Ag=="
+  "sha256": "36d3ddb2ef16827cc24cf71d1c4d58e5a91f89057c92cdf4a5b18e28a97cc236",
+  "size": 4600902,
+  "notes": "Shift-click two HUD pieces in the HUD editor to combine them: they stay edge to edge and move together",
+  "sig": "/qIcJRuZ7giW12wR518YOTGS1d8k2VkXdesKjAYj/yAsgFKX4pwW+VCL3ynHkhk59unAb5d/Quk/cuuAGYECBw=="
 }

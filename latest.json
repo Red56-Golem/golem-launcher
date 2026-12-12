@@ -1,8 +1,8 @@
 {
-  "version": "1.80.3",
+  "version": "1.81.0",
   "file": "golem-debug.jar",
-  "sha256": "403a5c3782b72f8af5b34aa2a7f7e9080a04ab32253cdfa4c401fd80910a5a4b",
-  "size": 4403932,
-  "notes": "Bubble letters in the menu. Friends, Waypoints, Theme, Config and Baritone now open inside the new menu",
-  "sig": "dSYmNy6vouf67f8zflpA/AIeoObn9ebxJ1vXN44rQqsYPNwgNuJKVL1QqG2aQcADEMi18c+ISuI7jOev8F5XDw=="
+  "sha256": "8556cedca6606c6531944bb9cbf708ea9581da2e1ac405817a32a49923b638c6",
+  "size": 4519782,
+  "notes": "Golem Debug is now Redox Debug: new look and logo, a font picker, full module descriptions, snow and animations",
+  "sig": "EmOvQR0N+ZNVC7lMqeca9qwSlImG90cns5zBPDorAI+IUOhYVYTeb1/aki2Zv6S+1yfa8Bu/KRO/mo/jTnFZAA=="
 }
